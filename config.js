@@ -1,3 +1,10 @@
-/* অ্যাডমিন প্যানেলের URL: https://taskoraadmin.onrender.com
-   API_URL: সার্ভারের Render URL (no trailing slash). */
-window.APP_CONFIG = { API_URL: "", ADMIN_UID: "YGsUvq6qWvOZzlsYnWuNf74uw4x1" };
+/* ============================================================
+   config.js
+   API_URL     = ইউজার সার্ভারের URL (শেষে / দেবেন না)
+   অ্যাডমিন প্যানেল: https://taskoraadmin00.onrender.com
+   বট: @TaskoraIncomeBot
+   ============================================================ */
+window.APP_CONFIG = {
+  API_URL: "https://taskora0.onrender.com",
+  ADMIN_UID: "YGsUvq6qWvOZzlsYnWuNf74uw4x1"
+};
